@@ -1,0 +1,12 @@
+Server
+- Implemented in C using sockets (AF_INET, SOCK_STREAM).
+- Accepts multiple client connections.
+
+
+- Forks a child process for each request.
+- Child thread responsibilities:
+  - Parse the client request.
+  - Perform the operation (list titles, list authors, or search author).
+  - Send the result back to the client.
+  - Append the request and result summary to the shared log.
+
